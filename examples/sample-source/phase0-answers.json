@@ -1,0 +1,18 @@
+{
+  "_note": "演示用模拟用户回答，非真实用户确认",
+  "what_materials": "教材大纲（textbook-outline.txt）+ 课堂讲义（lecture-slides.txt），均为合成演示文本",
+  "what_counts_for_exam": "以 textbook-outline.txt 为准，它的目录层级是结构来源，末尾习题/答案是考核线索来源",
+  "what_is_supplemental": "lecture-slides.txt 只做补充说明，不提供考频信号",
+  "roles": {
+    "AUTHORITATIVE": [
+      "examples/sample-materials/textbook-outline.txt"
+    ],
+    "STRUCTURAL": [
+      "examples/sample-materials/textbook-outline.txt"
+    ],
+    "SUPPLEMENTAL": [
+      "examples/sample-materials/lecture-slides.txt"
+    ]
+  },
+  "conflicts": []
+}

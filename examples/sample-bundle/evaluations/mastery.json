@@ -1,0 +1,26 @@
+{
+  "_note": "演示样例：L01 连线题与 F01 费曼复述后的掌握状态快照。status 取值 master|weak|unknown；weak 节点是回退先修与'昨日薄弱节点回忆清单'的唯一来源。",
+  "records": [
+    {
+      "node_id": "nb5172a28fa",
+      "status": "weak",
+      "last_checked": "2026-12-08",
+      "error_count": 2,
+      "source_question": "L01 为什么涨价不总是坏消息"
+    },
+    {
+      "node_id": "nb0f97bccd2",
+      "status": "master",
+      "last_checked": "2026-12-08",
+      "error_count": 0,
+      "source_question": "F02 稀缺性"
+    },
+    {
+      "node_id": "ne0e3542c5f",
+      "status": "unknown",
+      "last_checked": null,
+      "error_count": 0,
+      "source_question": null
+    }
+  ]
+}

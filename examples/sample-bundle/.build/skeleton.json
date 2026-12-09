@@ -1,0 +1,444 @@
+{
+  "source": "examples/sample-materials/textbook-outline.txt",
+  "phase": "1-skeleton",
+  "role": "correctable-outline",
+  "node_count": 17,
+  "nodes": [
+    {
+      "id": "n2d7b591fb9",
+      "title": "第1章 稀缺与选择",
+      "level": 1,
+      "order": 1,
+      "parent": null,
+      "locator": {
+        "source": "examples/sample-materials/textbook-outline.txt",
+        "page": null,
+        "kind": "outline"
+      },
+      "status": "skeleton_only",
+      "inferred": true
+    },
+    {
+      "id": "nb0f97bccd2",
+      "title": "稀缺性",
+      "level": 2,
+      "order": 2,
+      "parent": "n2d7b591fb9",
+      "locator": {
+        "source": "examples/sample-materials/textbook-outline.txt",
+        "page": null,
+        "kind": "outline"
+      },
+      "status": "skeleton_only",
+      "inferred": true
+    },
+    {
+      "id": "nb5172a28fa",
+      "title": "机会成本",
+      "level": 2,
+      "order": 3,
+      "parent": "n2d7b591fb9",
+      "locator": {
+        "source": "examples/sample-materials/textbook-outline.txt",
+        "page": null,
+        "kind": "outline"
+      },
+      "status": "skeleton_only",
+      "inferred": true
+    },
+    {
+      "id": "nbec2111540",
+      "title": "次优用途",
+      "level": 3,
+      "order": 4,
+      "parent": "nb5172a28fa",
+      "locator": {
+        "source": "examples/sample-materials/textbook-outline.txt",
+        "page": null,
+        "kind": "outline"
+      },
+      "status": "skeleton_only",
+      "inferred": true
+    },
+    {
+      "id": "n853c14522b",
+      "title": "沉没成本",
+      "level": 3,
+      "order": 5,
+      "parent": "nb5172a28fa",
+      "locator": {
+        "source": "examples/sample-materials/textbook-outline.txt",
+        "page": null,
+        "kind": "outline"
+      },
+      "status": "skeleton_only",
+      "inferred": true
+    },
+    {
+      "id": "n29563fac4f",
+      "title": "比较优势",
+      "level": 2,
+      "order": 6,
+      "parent": "n2d7b591fb9",
+      "locator": {
+        "source": "examples/sample-materials/textbook-outline.txt",
+        "page": null,
+        "kind": "outline"
+      },
+      "status": "skeleton_only",
+      "inferred": true
+    },
+    {
+      "id": "nf47b08c8aa",
+      "title": "第2章 需求与供给",
+      "level": 1,
+      "order": 7,
+      "parent": null,
+      "locator": {
+        "source": "examples/sample-materials/textbook-outline.txt",
+        "page": null,
+        "kind": "outline"
+      },
+      "status": "skeleton_only",
+      "inferred": true
+    },
+    {
+      "id": "n74e9e27b99",
+      "title": "需求定律",
+      "level": 2,
+      "order": 8,
+      "parent": "nf47b08c8aa",
+      "locator": {
+        "source": "examples/sample-materials/textbook-outline.txt",
+        "page": null,
+        "kind": "outline"
+      },
+      "status": "skeleton_only",
+      "inferred": true
+    },
+    {
+      "id": "n322c2416bc",
+      "title": "供给定律",
+      "level": 2,
+      "order": 9,
+      "parent": "nf47b08c8aa",
+      "locator": {
+        "source": "examples/sample-materials/textbook-outline.txt",
+        "page": null,
+        "kind": "outline"
+      },
+      "status": "skeleton_only",
+      "inferred": true
+    },
+    {
+      "id": "ne0e3542c5f",
+      "title": "均衡价格",
+      "level": 2,
+      "order": 10,
+      "parent": "nf47b08c8aa",
+      "locator": {
+        "source": "examples/sample-materials/textbook-outline.txt",
+        "page": null,
+        "kind": "outline"
+      },
+      "status": "skeleton_only",
+      "inferred": true
+    },
+    {
+      "id": "n54f44e3282",
+      "title": "第3章 弹性",
+      "level": 1,
+      "order": 11,
+      "parent": null,
+      "locator": {
+        "source": "examples/sample-materials/textbook-outline.txt",
+        "page": null,
+        "kind": "outline"
+      },
+      "status": "skeleton_only",
+      "inferred": true
+    },
+    {
+      "id": "nf0d8b98e7b",
+      "title": "需求价格弹性",
+      "level": 2,
+      "order": 12,
+      "parent": "n54f44e3282",
+      "locator": {
+        "source": "examples/sample-materials/textbook-outline.txt",
+        "page": null,
+        "kind": "outline"
+      },
+      "status": "skeleton_only",
+      "inferred": true
+    },
+    {
+      "id": "n4c8bc40c4d",
+      "title": "收入弹性",
+      "level": 2,
+      "order": 13,
+      "parent": "n54f44e3282",
+      "locator": {
+        "source": "examples/sample-materials/textbook-outline.txt",
+        "page": null,
+        "kind": "outline"
+      },
+      "status": "skeleton_only",
+      "inferred": true
+    },
+    {
+      "id": "n38077f682f",
+      "title": "需求变动",
+      "level": 2,
+      "order": 14,
+      "parent": null,
+      "locator": {
+        "source": "references/supplemental-notes.md",
+        "line": "3",
+        "kind": "outline"
+      },
+      "status": "supplemental",
+      "inferred": true,
+      "supplemental": true
+    },
+    {
+      "id": "n5739905c21",
+      "title": "绝对优势",
+      "level": 2,
+      "order": 15,
+      "parent": null,
+      "locator": {
+        "source": "references/supplemental-notes.md",
+        "line": "2",
+        "kind": "outline"
+      },
+      "status": "supplemental",
+      "inferred": true,
+      "supplemental": true
+    },
+    {
+      "id": "n8fc92d6748",
+      "title": "弹性 vs 斜率",
+      "level": 2,
+      "order": 16,
+      "parent": null,
+      "locator": {
+        "source": "references/supplemental-notes.md",
+        "line": "4",
+        "kind": "outline"
+      },
+      "status": "supplemental",
+      "inferred": true,
+      "supplemental": true
+    },
+    {
+      "id": "ne6080aad38",
+      "title": "无谓损失",
+      "level": 2,
+      "order": 17,
+      "parent": null,
+      "locator": {
+        "source": "references/supplemental-notes.md",
+        "line": "5",
+        "kind": "outline"
+      },
+      "status": "supplemental",
+      "inferred": true,
+      "supplemental": true
+    }
+  ],
+  "edges": [
+    {
+      "from": "n2d7b591fb9",
+      "to": "nb0f97bccd2",
+      "reason": "nesting",
+      "kind": "contains",
+      "inferred": true,
+      "is_dependency": false,
+      "evidence": null
+    },
+    {
+      "from": "n2d7b591fb9",
+      "to": "nb5172a28fa",
+      "reason": "nesting",
+      "kind": "contains",
+      "inferred": true,
+      "is_dependency": false,
+      "evidence": null
+    },
+    {
+      "from": "nb5172a28fa",
+      "to": "nbec2111540",
+      "reason": "nesting",
+      "kind": "contains",
+      "inferred": true,
+      "is_dependency": false,
+      "evidence": null
+    },
+    {
+      "from": "nb5172a28fa",
+      "to": "n853c14522b",
+      "reason": "nesting",
+      "kind": "contains",
+      "inferred": true,
+      "is_dependency": false,
+      "evidence": null
+    },
+    {
+      "from": "n2d7b591fb9",
+      "to": "n29563fac4f",
+      "reason": "nesting",
+      "kind": "contains",
+      "inferred": true,
+      "is_dependency": false,
+      "evidence": null
+    },
+    {
+      "from": "nf47b08c8aa",
+      "to": "n74e9e27b99",
+      "reason": "nesting",
+      "kind": "contains",
+      "inferred": true,
+      "is_dependency": false,
+      "evidence": null
+    },
+    {
+      "from": "nf47b08c8aa",
+      "to": "n322c2416bc",
+      "reason": "nesting",
+      "kind": "contains",
+      "inferred": true,
+      "is_dependency": false,
+      "evidence": null
+    },
+    {
+      "from": "nf47b08c8aa",
+      "to": "ne0e3542c5f",
+      "reason": "nesting",
+      "kind": "contains",
+      "inferred": true,
+      "is_dependency": false,
+      "evidence": null
+    },
+    {
+      "from": "n54f44e3282",
+      "to": "nf0d8b98e7b",
+      "reason": "nesting",
+      "kind": "contains",
+      "inferred": true,
+      "is_dependency": false,
+      "evidence": null
+    },
+    {
+      "from": "n54f44e3282",
+      "to": "n4c8bc40c4d",
+      "reason": "nesting",
+      "kind": "contains",
+      "inferred": true,
+      "is_dependency": false,
+      "evidence": null
+    },
+    {
+      "from": "n2d7b591fb9",
+      "to": "nf47b08c8aa",
+      "reason": "chapter_order",
+      "kind": "order",
+      "inferred": true,
+      "is_dependency": false,
+      "evidence": null
+    },
+    {
+      "from": "nf47b08c8aa",
+      "to": "n54f44e3282",
+      "reason": "chapter_order",
+      "kind": "order",
+      "inferred": true,
+      "is_dependency": false,
+      "evidence": null
+    },
+    {
+      "from": "nb0f97bccd2",
+      "to": "nb5172a28fa",
+      "reason": "chapter_order",
+      "kind": "order",
+      "inferred": true,
+      "is_dependency": false,
+      "evidence": null
+    },
+    {
+      "from": "nb5172a28fa",
+      "to": "n29563fac4f",
+      "reason": "chapter_order",
+      "kind": "order",
+      "inferred": true,
+      "is_dependency": false,
+      "evidence": null
+    },
+    {
+      "from": "n29563fac4f",
+      "to": "n74e9e27b99",
+      "reason": "chapter_order",
+      "kind": "order",
+      "inferred": true,
+      "is_dependency": false,
+      "evidence": null
+    },
+    {
+      "from": "n74e9e27b99",
+      "to": "n322c2416bc",
+      "reason": "chapter_order",
+      "kind": "order",
+      "inferred": true,
+      "is_dependency": false,
+      "evidence": null
+    },
+    {
+      "from": "n322c2416bc",
+      "to": "ne0e3542c5f",
+      "reason": "chapter_order",
+      "kind": "order",
+      "inferred": true,
+      "is_dependency": false,
+      "evidence": null
+    },
+    {
+      "from": "ne0e3542c5f",
+      "to": "nf0d8b98e7b",
+      "reason": "chapter_order",
+      "kind": "order",
+      "inferred": true,
+      "is_dependency": false,
+      "evidence": null
+    },
+    {
+      "from": "nf0d8b98e7b",
+      "to": "n4c8bc40c4d",
+      "reason": "chapter_order",
+      "kind": "order",
+      "inferred": true,
+      "is_dependency": false,
+      "evidence": null
+    },
+    {
+      "from": "nbec2111540",
+      "to": "n853c14522b",
+      "reason": "chapter_order",
+      "kind": "order",
+      "inferred": true,
+      "is_dependency": false,
+      "evidence": null
+    }
+  ],
+  "mermaid": "flowchart TD\n  n2d7b591fb9[\"第1章 稀缺与选择\"]\n  nb0f97bccd2[\"稀缺性\"]\n  nb5172a28fa[\"机会成本\"]\n  nbec2111540[\"次优用途\"]\n  n853c14522b[\"沉没成本\"]\n  n29563fac4f[\"比较优势\"]\n  nf47b08c8aa[\"第2章 需求与供给\"]\n  n74e9e27b99[\"需求定律\"]\n  n322c2416bc[\"供给定律\"]\n  ne0e3542c5f[\"均衡价格\"]\n  n54f44e3282[\"第3章 弹性\"]\n  nf0d8b98e7b[\"需求价格弹性\"]\n  n4c8bc40c4d[\"收入弹性\"]\n  n38077f682f[\"需求变动\"]\n  n5739905c21[\"绝对优势\"]\n  n8fc92d6748[\"弹性 vs 斜率\"]\n  ne6080aad38[\"无谓损失\"]\n  n2d7b591fb9 -.->|nesting| nb0f97bccd2\n  n2d7b591fb9 -.->|nesting| nb5172a28fa\n  nb5172a28fa -.->|nesting| nbec2111540\n  nb5172a28fa -.->|nesting| n853c14522b\n  n2d7b591fb9 -.->|nesting| n29563fac4f\n  nf47b08c8aa -.->|nesting| n74e9e27b99\n  nf47b08c8aa -.->|nesting| n322c2416bc\n  nf47b08c8aa -.->|nesting| ne0e3542c5f\n  n54f44e3282 -.->|nesting| nf0d8b98e7b\n  n54f44e3282 -.->|nesting| n4c8bc40c4d\n  n2d7b591fb9 -.->|chapter_order| nf47b08c8aa\n  nf47b08c8aa -.->|chapter_order| n54f44e3282\n  nb0f97bccd2 -.->|chapter_order| nb5172a28fa\n  nb5172a28fa -.->|chapter_order| n29563fac4f\n  n29563fac4f -.->|chapter_order| n74e9e27b99\n  n74e9e27b99 -.->|chapter_order| n322c2416bc\n  n322c2416bc -.->|chapter_order| ne0e3542c5f\n  ne0e3542c5f -.->|chapter_order| nf0d8b98e7b\n  nf0d8b98e7b -.->|chapter_order| n4c8bc40c4d\n  nbec2111540 -.->|chapter_order| n853c14522b",
+  "cycles": [],
+  "needs_human_confirmation": false,
+  "warning": "Phase 1 outline only. Edges are structural (contains/order), not dependencies. Show this to the user before Phase 2.",
+  "title_corrections": [
+    {
+      "from": "n92c0426733",
+      "to": "n853c14522b",
+      "reason": "concept title corrected; id is title-derived"
+    }
+  ],
+  "supplemental_node_count": 4
+}

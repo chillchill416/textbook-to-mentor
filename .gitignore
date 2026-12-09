@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.egg-info/
+.venv/
+
+# Teaching materials are never distributed with this skill.
+# Keep PDFs, OCR dumps and hand-typed outlines outside the repo;
+# the synthetic sample materials below are the only exceptions.
+*.pdf
+*.pptx
+*.ppt
+*.doc
+*.docx
+*.mp4
+*.mp3
+raw/
+materials/
+!examples/sample-materials/

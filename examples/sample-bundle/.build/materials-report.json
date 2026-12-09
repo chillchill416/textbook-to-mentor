@@ -1,0 +1,66 @@
+{
+  "source_dir": "examples/sample-materials",
+  "files": [
+    {
+      "path": "lecture-slides.txt",
+      "type": "text",
+      "size_kb": 0.2,
+      "pages": null,
+      "slides": null,
+      "outline_depth": 1,
+      "exercise_signal": true,
+      "text_layer_chars": null,
+      "needs_ocr": false,
+      "manual_outline_required": false,
+      "size_signal": "110 chars",
+      "encoding": "utf-8-sig",
+      "text_role": "slides",
+      "probe_status": "ok",
+      "deps_missing": []
+    },
+    {
+      "path": "textbook-outline.txt",
+      "type": "text",
+      "size_kb": 0.3,
+      "pages": null,
+      "slides": null,
+      "outline_depth": 3,
+      "exercise_signal": true,
+      "text_layer_chars": null,
+      "needs_ocr": false,
+      "manual_outline_required": false,
+      "size_signal": "185 chars",
+      "encoding": "utf-8-sig",
+      "text_role": "book",
+      "probe_status": "ok",
+      "deps_missing": []
+    }
+  ],
+  "roles": {
+    "AUTHORITATIVE": [
+      "textbook-outline.txt"
+    ],
+    "STRUCTURAL": [
+      "textbook-outline.txt"
+    ],
+    "SUPPLEMENTAL": [
+      "lecture-slides.txt"
+    ]
+  },
+  "proposal": {
+    "strategy": "textbook_plus_slides",
+    "suggested_structural_source": "textbook",
+    "weight_note": "PPT/讲义命中章节标高频；教材提供全集结构",
+    "is_inference": false,
+    "must_confirm_with_user": false
+  },
+  "conflicts": [],
+  "confirmed_by_user": true,
+  "next_action": "Phase 0 已确认，可进入 Phase 1 骨架速出",
+  "user_answers": {
+    "what_materials": "教材大纲（textbook-outline.txt）+ 课堂讲义（lecture-slides.txt），均为合成演示文本",
+    "what_counts_for_exam": "以 textbook-outline.txt 为准，它的目录层级是结构来源，末尾习题/答案是考核线索来源",
+    "what_is_supplemental": "lecture-slides.txt 只做补充说明，不提供考频信号"
+  },
+  "_note": "演示用模拟用户回答，非真实用户确认"
+}

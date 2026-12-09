@@ -1,0 +1,49 @@
+{
+  "_note": "演示用模拟扫描报告，非真实教材扫描结果",
+  "source_dir": "examples/sample-materials",
+  "files": [
+    {
+      "path": "lecture-slides.txt",
+      "type": "text",
+      "size_kb": 0.2,
+      "pages": null,
+      "slides": null,
+      "outline_depth": 1,
+      "exercise_signal": true,
+      "size_signal": "103 chars",
+      "encoding": "utf-8",
+      "text_role": "slides",
+      "probe_status": "ok",
+      "deps_missing": []
+    },
+    {
+      "path": "textbook-outline.txt",
+      "type": "text",
+      "size_kb": 0.3,
+      "pages": null,
+      "slides": null,
+      "outline_depth": 3,
+      "exercise_signal": true,
+      "size_signal": "178 chars",
+      "encoding": "utf-8",
+      "text_role": "book",
+      "probe_status": "ok",
+      "deps_missing": []
+    }
+  ],
+  "roles": {
+    "AUTHORITATIVE": [],
+    "STRUCTURAL": [],
+    "SUPPLEMENTAL": []
+  },
+  "proposal": {
+    "strategy": "textbook_plus_slides",
+    "suggested_structural_source": "textbook",
+    "weight_note": "PPT/讲义命中章节标高频；教材提供全集结构",
+    "is_inference": true,
+    "must_confirm_with_user": true
+  },
+  "conflicts": [],
+  "confirmed_by_user": false,
+  "next_action": "展示文件清单并问用户三句：给了哪些/以哪份为准/哪些是补充"
+}

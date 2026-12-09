@@ -1,0 +1,34 @@
+{
+  "bundle": "textbook-to-mentor/v0.1",
+  "book": {
+    "slug": "sample-microeconomics",
+    "title": "微观经济学（合成演示样例）",
+    "author": "合成样例，非真实教材",
+    "source_language": "zh"
+  },
+  "synthetic": true,
+  "materials": {
+    "files": [
+      {"path": "examples/sample-materials/textbook-outline.txt", "type": "text"},
+      {"path": "examples/sample-materials/lecture-slides.txt", "type": "text"}
+    ],
+    "roles": {
+      "AUTHORITATIVE": ["examples/sample-materials/textbook-outline.txt"],
+      "STRUCTURAL": ["examples/sample-materials/textbook-outline.txt"],
+      "SUPPLEMENTAL": ["examples/sample-materials/lecture-slides.txt"]
+    },
+    "strategy": "textbook_plus_slides",
+    "weight_note": "教材目录定结构；讲义只做补充说明，不提供考频信号",
+    "conflicts": [],
+    "confirmed_by_user": true
+  },
+  "pipeline": {
+    "current_phase": "2",
+    "completed": ["0", "1"],
+    "timestamps": {"0": "2026-12-08T22:40:00+08:00", "1": "2026-12-08T22:41:00+08:00"},
+    "needs_user_confirmation": false
+  },
+  "evaluation": {
+    "types": ["cross_chapter_link", "feynman_recitation"]
+  }
+}

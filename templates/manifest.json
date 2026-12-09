@@ -1,0 +1,32 @@
+{
+  "bundle": "textbook-to-mentor/v0.1",
+  "book": {
+    "slug": "",
+    "title": "",
+    "author": "",
+    "source_language": "zh"
+  },
+  "materials": {
+    "files": [],
+    "roles": {
+      "AUTHORITATIVE": [],
+      "STRUCTURAL": [],
+      "SUPPLEMENTAL": []
+    },
+    "strategy": "",
+    "weight_note": "",
+    "conflicts": [],
+    "confirmed_by_user": false,
+    "user_answers": {}
+  },
+  "pipeline": {
+    "current_phase": "0",
+    "completed": [],
+    "timestamps": {},
+    "needs_user_confirmation": true
+  },
+  "evaluation": {
+    "types": ["cross_chapter_link", "feynman_recitation"]
+  },
+  "synthetic": false
+}
